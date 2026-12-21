@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local Course Status — Berkhamsted Golf Club</title>
+  <style>
+    :root {
+      --bg: #f4f6f4;
+      --card: #ffffff;
+      --primary: #1b4332;
+      --primary-light: #2d6a4f;
+      --text: #1f2933;
+      --muted: #616e7c;
+      --border: #e4e7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 24px 16px;
+    }
+    .container { max-width: 1050px; margin: 0 auto; }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 24px 28px;
+      border-radius: 12px 12px 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    header h1 { margin: 0; font-size: 1.5rem; font-weight: 700; }
+    header p { margin: 4px 0 0; font-size: 0.9rem; opacity: 0.88; }
+    .run-meta {
+      background: rgba(255, 255, 255, 0.14);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+    }
+    .table-card {
+      background: var(--card);
+      border-radius: 0 0 12px 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+      overflow-x: auto;
+    }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    thead th {
+      background: #edf2ef;
+      color: var(--primary);
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 14px 18px;
+      border-bottom: 2px solid var(--border);
+    }
+    tbody tr { border-bottom: 1px solid var(--border); transition: background 0.15s ease; }
+    tbody tr:hover { background: #f9fbf9; }
+    tbody td { padding: 14px 18px; vertical-align: top; font-size: 0.94rem; }
+    .club-name a { color: var(--primary-light); font-weight: 600; text-decoration: none; }
+    .club-name a:hover { text-decoration: underline; }
+    .updated { color: var(--muted); white-space: nowrap; font-size: 0.88rem; }
+    .status-cell { line-height: 1.45; }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+    .badge-open { background: #d8f3dc; color: #1b4332; }
+    .badge-restricted { background: #fff3cd; color: #7a4f01; }
+    .badge-closed { background: #fde2e2; color: #9b1c1c; }
+    .badge-unknown { background: #e5e7eb; color: #374151; }
+    footer { text-align: center; color: var(--muted); font-size: 0.82rem; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Local Course Status Monitor</h1>
+        <p>Berkhamsted Golf Club — Golf Operations Briefing</p>
+      </div>
+      <div class="run-meta">
+        <strong>Last Run:</strong> Monday 21 December 2026, 17:10
+      </div>
+    </header>
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr>
+            <th>Course Name</th>
+            <th>Last Updated</th>
+            <th>Course Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+        <tr>
+          <td class="club-name">
+            <a href="https://www.ashridgegolfclub.ltd.uk/" target="_blank" rel="noopener noreferrer">
+              Ashridge
+            </a>
+          </td>
+          <td class="updated">Not specified</td>
+          <td class="status-cell">
+            <span class="badge badge-open">OPEN</span>
+            <span class="status-text">Course Status Course Status ● Ashridge Golf Club: Golf course and driving range open. Please use divot bags and repair pitchmarks .Thank you.</span>
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="club-name">
+            <a href="https://www.beaconsfieldgolfclub.co.uk/" target="_blank" rel="noopener noreferrer">
+              Beaconsfield
+            </a>
+          </td>
+          <td class="updated">21st Dec 2026</td>
+          <td class="status-cell">
+            <span class="badge badge-open">OPEN</span>
+            <span class="status-text">Course Status Course &amp; practice facilities OPEN. Greens spraying in progress. Carrying bags preferred. Trolleys allowed No buggies. Grounds maintenance will commence at 6:45am. Lee March Course Manager Updated: 21st...</span>
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="club-name">
+            <a href="https://www.bbgc.co.uk/" target="_blank" rel="noopener noreferrer">
+              Burnham Beeches
+            </a>
+          </td>
+          <td class="updated">21st Dec 2026</td>
+          <td class="status-cell">
+            <span class="badge badge-restricted">RESTRICTED</span>
+            <span class="status-text">Course Status Golf Course &amp; Practice Facilities are Open with the following restrictions Level - 4 Carry Only. Thank you. Updated: 21st Dec 2026</span>
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="club-name">
+            <a href="https://www.dunstabledownsgolf.co.uk/" target="_blank" rel="noopener noreferrer">
+              Dunstable Downs
+            </a>
+          </td>
+          <td class="updated">2026-12-21 14:42:31</td>
+          <td class="status-cell">
+            <span class="badge badge-unknown">CHECK</span>
+            <span class="status-text">Advance notice- Tuesday - Alternate Greens #8 &amp; #9. NO RIDE ON BUGGIES PERMITTED DUE TO RECENT HEAVY RAINFALL. Updated: 21/12/2026 14:35:34</span>
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="club-name">
+            <a href="https://www.hadleywoodgc.com/" target="_blank" rel="noopener noreferrer">
+              Hadley Wood
+            </a>
+          </td>
+          <td class="updated">19th Dec 2026</td>
+          <td class="status-cell">
+            <span class="badge badge-open">OPEN</span>
+            <span class="status-text">Course Status Course Status Course open. Trolleys may be used. Golf mats must be used Updated: 19th Dec 2026</span>
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="club-name">
+            <a href="https://www.harpendengolfclub.co.uk/" target="_blank" rel="noopener noreferrer">
+              Harpenden
+            </a>
+          </td>
+          <td class="updated">2026-12-21 17:00:08</td>
+          <td class="status-cell">
+            <span class="badge badge-restricted">RESTRICTED</span>
+            <span class="status-text">The course is open. We ask all golfers to carry. For the few unable to carry their clubs a lightweight pull trolley may be used. Fairway mats are compulsory. Thank you. Updated: 20th Dec 2026</span>
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="club-name">
+            <a href="https://www.harpendencommongolfclub.co.uk/" target="_blank" rel="noopener noreferrer">
+              Harpenden Common
+            </a>
+          </td>
+          <td class="updated">21st Dec 2026</td>
+          <td class="status-cell">
+            <span class="badge badge-restricted">RESTRICTED</span>
+            <span class="status-text">Weather for Today Mon 21 8ºC Course Status Course Status ✅COURSE OPEN ✅ – No buggies permitted, including medical exemptions – Medically registered trolleys only – 90° trolley rule in effect – Fairway mats compulsory...</span>
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="club-name">
+            <a href="https://www.midhertsgolfclub.co.uk/" target="_blank" rel="noopener noreferrer">
+              Mid Herts
+            </a>
+          </td>
+          <td class="updated">Not specified</td>
+          <td class="status-cell">
+            <span class="badge badge-restricted">RESTRICTED</span>
+            <span class="status-text">Course Status ● Mid Herts Golf Club: Course Open. Fairway mats compulsory. No Buggies. Clubhouse, Swing Studio and Pro Shop open.</span>
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="club-name">
+            <a href="https://www.moorparkgc.co.uk/conditions" target="_blank" rel="noopener noreferrer">
+              Moor Park
+            </a>
+          </td>
+          <td class="updated">Not specified</td>
+          <td class="status-cell">
+            <span class="badge badge-closed">CLOSED</span>
+            <span class="status-text">Course status Course: Course Open (Compulsory Fairway Mats) | Trolleys: Winter Wheels &amp; Push Trolleys Only | Buggies: Road Course Only | Short Game Area: Open | Putting Green: Open | Driving Range: Open (Range closed...</span>
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="club-name">
+            <a href="https://www.portersparkgolfclub.co.uk/" target="_blank" rel="noopener noreferrer">
+              Porters Park
+            </a>
+          </td>
+          <td class="updated">Not specified</td>
+          <td class="status-cell">
+            <span class="badge badge-restricted">RESTRICTED</span>
+            <span class="status-text">Course Status ● Porters Park: Following this afternoons rain there will be a course inspection tomorrow morning &amp; a decision will be made by 7.30. Please check website before leaving home. If open carry only is likely.</span>
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="club-name">
+            <a href="https://www.southhertsgolfclub.co.uk/" target="_blank" rel="noopener noreferrer">
+              South Herts
+            </a>
+          </td>
+          <td class="updated">20th Dec 2026 Course Open</td>
+          <td class="status-cell">
+            <span class="badge badge-closed">CLOSED</span>
+            <span class="status-text">Course Status Course Open. No buggies. Trolleys are allowed. Halfway hut closed Thank you. Updated: 20th Dec 2026 Course Open. No buggies. Trolleys are allowed. Thank you. Updated: 5th Dec 2026</span>
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="club-name">
+            <a href="https://stocksgolfclub.co.uk/" target="_blank" rel="noopener noreferrer">
+              Stocks
+            </a>
+          </td>
+          <td class="updated">Not specified</td>
+          <td class="status-cell">
+            <span class="badge badge-restricted">RESTRICTED</span>
+            <span class="status-text">Monday 21st winter wheels only</span>
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="club-name">
+            <a href="https://www.verulamgolf.co.uk/" target="_blank" rel="noopener noreferrer">
+              Verulum
+            </a>
+          </td>
+          <td class="updated">Not specified</td>
+          <td class="status-cell">
+            <span class="badge badge-restricted">RESTRICTED</span>
+            <span class="status-text">Course Status ● Verulam: Course Open; Buggies RED. Please carry if you can. Mandatory use of Fairway Mats. Available on 1st tee, please return to box behind 18th green. DO NOT enter the fenced off area on 10, under...</span>
+          </td>
+        </tr>
+        
+        <tr>
+          <td class="club-name">
+            <a href="https://www.westhertsgolfclub.co.uk/" target="_blank" rel="noopener noreferrer">
+              West Herts
+            </a>
+          </td>
+          <td class="updated">Not specified</td>
+          <td class="status-cell">
+            <span class="badge badge-open">OPEN</span>
+            <span class="status-text">Course Status ● West Herts Golf Course: Course Open. Carry preferred. Pull trolley/medically exemption electric. No buggies (wet/slippery ground conditions). Range Open from 9.15. (no vehicle access). Woodland work...</span>
+          </td>
+        </tr>
+        
+        </tbody>
+      </table>
+    </div>
+    <footer>
+      Monitoring 14 local club(s). Click any club name to verify directly on their website.
+    </footer>
+  </div>
+</body>
+</html>
