@@ -1,5 +1,5 @@
 {
-  "last_run": "Tuesday 22 December 2026, 10:45",
+  "last_run": "Tuesday 22 December 2026, 10:53",
   "courses": [
     {
       "course_name": "Berkhamsted",
@@ -67,9 +67,9 @@
     {
       "course_name": "Moor Park",
       "url": "https://www.moorparkgc.co.uk/conditions",
-      "status": "Course status Course: Course Open (Compulsory Fairway Mats) | Trolleys: Winter Wheels & Push Trolleys Only | Buggies: Road Course Only | Short Game Area: Open | Putting Green: Open | Driving Range: Open (Range closed...",
+      "status": "High Course: Course Open (Compulsory Fairway Mats)",
       "last_updated": "Not specified",
-      "badge": "closed"
+      "badge": "restricted"
     },
     {
       "course_name": "Porters Park",
