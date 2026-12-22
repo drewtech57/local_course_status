@@ -466,6 +466,22 @@ def main() -> None:
     write_outputs(results, run_timestamp)
     print(f"\nDone! Outputs written to:\n  - {CSV_FILE}\n  - {JSON_FILE}\n  - {HTML_FILE}")
 
+    # Append lightweight history log (no full status text)
+    history_path = Path("output/status_history.csv")
+    history_path.parent.mkdir(parents=True, exist_ok=True)
+    now = datetime.now()
+    date_str = now.strftime("%Y-%m-%d")
+    time_str = now.strftime("%H:%M")
+    write_header = not history_path.exists() or history_path.stat().st_size == 0
+    with history_path.open("a", encoding="utf-8", newline="") as hf:
+        import csv as _csv
+        writer = _csv.writer(hf)
+        if write_header:
+            writer.writerow(["date", "time", "course_name", "badge"])
+        for row in results:
+            writer.writerow([date_str, time_str, row.get("course_name", ""), row.get("badge", "unknown")])
+
+
 
 if __name__ == "__main__":
     main()
