@@ -216,7 +216,7 @@ def fetch_course_status(club: Dict[str, str]) -> Dict[str, str]:
             resp.raise_for_status()
             soup = BeautifulSoup(resp.text, "html.parser")
             page_text = clean_text(soup.get_text(" ", strip=True))
-            m = re.search(r"High Course conditions.*?Course:\s*([^|]+)", page_text, flags=re.IGNORECASE)
+            m = re.search(r"Course:\s*([^|]+)", page_text, flags=re.IGNORECASE)
             if m:
                 status_text = clean_text(m.group(1))
                 return {
