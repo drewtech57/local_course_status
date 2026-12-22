@@ -209,6 +209,32 @@ def fetch_wp_course_status_ajax(url: str) -> Tuple[str, str]:
 
 def fetch_course_status(club: Dict[str, str]) -> Dict[str, str]:
     # Fast-path for Harpenden Golf Club (awsite WP admin-ajax courseStatus handler)
+    # Fast-path for Moor Park Golf Club (specifically grab the High Course status, ignoring 'Range closed')
+    if "moorparkgc.co.uk" in club["url"].lower():
+        try:
+            resp = requests.get("https://www.moorparkgc.co.uk/conditions", headers=REQUEST_HEADERS, timeout=REQUEST_TIMEOUT)
+            resp.raise_for_status()
+            soup = BeautifulSoup(resp.text, "html.parser")
+            page_text = clean_text(soup.get_text(" ", strip=True))
+            m = re.search(r"High Course conditions.*?Course:\s*([^|]+)", page_text, flags=re.IGNORECASE)
+            if m:
+                status_text = clean_text(m.group(1))
+                return {
+                    "course_name": club["name"],
+                    "url": "https://www.moorparkgc.co.uk/conditions",
+                    "status": f"High Course: {status_text}",
+                    "last_updated": extract_timestamp(page_text) or "Today",
+                    "badge": classify_status_badge(status_text),
+                }
+        except Exception as exc:
+            return {
+                "course_name": club["name"],
+                "url": club["url"],
+                "status": f"Error checking Moor Park: {exc}",
+                "last_updated": "Unavailable",
+                "badge": "unknown",
+            }
+
     if any(d in club["url"].lower() for d in ["harpendengolfclub.co.uk", "dunstabledownsgolf.co.uk"]):
         try:
             status_text, last_updated = fetch_wp_course_status_ajax(club["url"])
