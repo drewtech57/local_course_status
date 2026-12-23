@@ -1,12 +1,12 @@
 {
-  "last_run": "Wednesday 23 December 2026, 09:39",
+  "last_run": "Wednesday 23 December 2026, 09:43",
   "courses": [
     {
       "course_name": "Berkhamsted",
       "url": "https://www.berkhamstedgolfclub.co.uk/",
       "status": "Course Status \u25cf Berkhamsted 18 Hole: Tier 2 Course Open No electric trolleys or buggies permitted (Push/pull trolleys allowed) Medical dispensation electric trolleys/buggies permitted). 1st tee closed until 9am due...",
       "last_updated": "Not specified",
-      "badge": "closed"
+      "badge": "open"
     },
     {
       "course_name": "Ashridge",
@@ -48,56 +48,56 @@
       "url": "https://www.harpendengolfclub.co.uk/",
       "status": "The course is open. We ask all golfers to carry. For the few unable to carry their clubs a lightweight pull trolley may be used. Fairway mats are compulsory. Thank you. Updated: 20th Dec 2026",
       "last_updated": "2026-12-23 09:30:09",
-      "badge": "restricted"
+      "badge": "open"
     },
     {
       "course_name": "Harpenden Common",
       "url": "https://www.harpendencommongolfclub.co.uk/",
       "status": "Weather for Today Wed 23 10\u00baC Course Status Course Status \u2705COURSE OPEN \u2705 \u2013 No buggies permitted, including medical exemptions \u2013 Medically registered trolleys only \u2013 90\u00b0 trolley rule in effect \u2013 Fairway mats...",
       "last_updated": "21st Dec 2026",
-      "badge": "restricted"
+      "badge": "open"
     },
     {
       "course_name": "Mid Herts",
       "url": "https://www.midhertsgolfclub.co.uk/",
       "status": "Course Status \u25cf Mid Herts Golf Club: Course Open. Fairway mats compulsory. No Buggies. Clubhouse, Swing Studio and Pro Shop open.",
       "last_updated": "Not specified",
-      "badge": "restricted"
+      "badge": "open"
     },
     {
       "course_name": "Moor Park",
       "url": "https://www.moorparkgc.co.uk/conditions",
       "status": "High Course: Course Open (Compulsory Fairway Mats)",
       "last_updated": "Not specified",
-      "badge": "restricted"
+      "badge": "open"
     },
     {
       "course_name": "Porters Park",
       "url": "https://www.portersparkgolfclub.co.uk/",
       "status": "Course Status \u25cf Porters Park: Course & range open. Carry only but members with medical exemptions may use trolleys. Do not take trolleys beyond the ropes around the greens. No buggies. Take care on slopes & banks....",
       "last_updated": "Not specified",
-      "badge": "restricted"
+      "badge": "open"
     },
     {
       "course_name": "South Herts",
       "url": "https://www.southhertsgolfclub.co.uk/",
       "status": "Course Status Course Open. No buggies. Trolleys are allowed. Halfway hut closed. Thank you. Updated: 23rd Dec 2026 Course Open. No buggies. Trolleys are allowed. Thank you. Updated: 5th Dec 2026",
       "last_updated": "23rd Dec 2026 Course Open",
-      "badge": "closed"
+      "badge": "open"
     },
     {
       "course_name": "Stocks",
       "url": "https://stocksgolfclub.co.uk/",
       "status": "Winter wheels only",
       "last_updated": "Not specified",
-      "badge": "restricted"
+      "badge": "unknown"
     },
     {
       "course_name": "Verulum",
       "url": "https://www.verulamgolf.co.uk/",
       "status": "Course Status \u25cf Verulam: Course Open; Buggies RED. Please carry if you can. Mandatory use of Fairway Mats. Available on 1st tee, please return to box behind 18th green. DO NOT enter the fenced off area on 10, under...",
       "last_updated": "Not specified",
-      "badge": "restricted"
+      "badge": "open"
     },
     {
       "course_name": "West Herts",
