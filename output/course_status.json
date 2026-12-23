@@ -1,5 +1,5 @@
 {
-  "last_run": "Wednesday 23 December 2026, 08:44",
+  "last_run": "Wednesday 23 December 2026, 09:19",
   "courses": [
     {
       "course_name": "Berkhamsted",
@@ -47,7 +47,7 @@
       "course_name": "Harpenden",
       "url": "https://www.harpendengolfclub.co.uk/",
       "status": "The course is open. We ask all golfers to carry. For the few unable to carry their clubs a lightweight pull trolley may be used. Fairway mats are compulsory. Thank you. Updated: 20th Dec 2026",
-      "last_updated": "2026-12-23 08:30:08",
+      "last_updated": "2026-12-23 09:00:10",
       "badge": "restricted"
     },
     {
@@ -88,9 +88,9 @@
     {
       "course_name": "Stocks",
       "url": "https://stocksgolfclub.co.uk/",
-      "status": "Status text not found \u2014 check website manually",
+      "status": "Winter wheels only",
       "last_updated": "Not specified",
-      "badge": "unknown"
+      "badge": "restricted"
     },
     {
       "course_name": "Verulum",
