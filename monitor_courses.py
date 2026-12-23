@@ -122,15 +122,19 @@ def extract_timestamp(text: str) -> str:
 
 
 def classify_status_badge(status_text: str) -> str:
-    low = status_text.lower()
-    if any(w in low for w in ["course closed", "closed", "waterlogged", "unplayable"]):
+    low = (status_text or "").lower()
+    # Explicit full course closure always wins
+    if any(w in low for w in ["course closed", "courses closed", "course is closed", "closed for play", "closed today", "closed all day", "waterlogged", "unplayable"]):
         return "closed"
-    if any(w in low for w in ["partially", "restricted", "temporary", "carry only", "frost", "9 holes", "winter wheels", "fairway mats"]):
-        return "restricted"
+    # If the course explicitly says it is open, classify as "open"
+    # (ignoring "halfway house closed", "range closed", "1st tee closed", etc.)
+    if any(w in low for w in ["course open", "courses open", "course is open"]):
+        return "open"
+    if "closed" in low:
+        return "closed"
     if "open" in low:
         return "open"
     return "unknown"
-
 
 def find_status_in_html(soup: BeautifulSoup) -> Tuple[str, str]:
     """
