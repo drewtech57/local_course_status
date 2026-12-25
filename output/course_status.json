@@ -1,5 +1,5 @@
 {
-  "last_run": "Thursday 24 December 2026, 12:39",
+  "last_run": "Friday 25 December 2026, 08:33",
   "courses": [
     {
       "course_name": "Berkhamsted",
@@ -32,9 +32,9 @@
     {
       "course_name": "Dunstable Downs",
       "url": "https://www.dunstabledownsgolf.co.uk/",
-      "status": "Thursday - Alternate Greens #8 & #9. Single seater ride on buggies will be permitted but to remain off of the fairways at all times. Vandalism overnight on 17th green. Temporary green in play while repairs carried out. Updated: 24/12/2026 08:07:06",
-      "last_updated": "2026-12-24 08:22:33",
-      "badge": "unknown"
+      "status": "Christmas Day & Boxing Gay - CLUBHOUSE CLOSED / Course Open to Members Only. Alternate Greens #8 & #9. Single seater ride on buggies will be permitted but to remain off of the fairways at all times. Updated: 24/12/2026 13:56:05",
+      "last_updated": "2026-12-25 04:02:29",
+      "badge": "open"
     },
     {
       "course_name": "Hadley Wood",
@@ -47,13 +47,13 @@
       "course_name": "Harpenden",
       "url": "https://www.harpendengolfclub.co.uk/",
       "status": "The course is open. We ask all golfers to carry. For the few unable to carry their clubs a lightweight pull trolley may be used. Fairway mats are compulsory. Thank you. Updated: 20th Dec 2026",
-      "last_updated": "2026-12-24 12:30:06",
+      "last_updated": "2026-12-25 08:30:07",
       "badge": "open"
     },
     {
       "course_name": "Harpenden Common",
       "url": "https://www.harpendencommongolfclub.co.uk/",
-      "status": "Weather for Today Thu 24 12\u00baC Course Status Course Status \u2705COURSE OPEN \u2705 \u2013 No buggies permitted, including medical exemptions \u2013 Medically registered trolleys only \u2013 90\u00b0 trolley rule in effect \u2013 Fairway mats...",
+      "status": "Weather for Today Fri 25 12\u00baC Course Status Course Status \u2705COURSE OPEN \u2705 \u2013 No buggies permitted, including medical exemptions \u2013 Medically registered trolleys only \u2013 90\u00b0 trolley rule in effect \u2013 Fairway mats...",
       "last_updated": "21st Dec 2026",
       "badge": "open"
     },
@@ -88,7 +88,7 @@
     {
       "course_name": "Stocks",
       "url": "https://stocksgolfclub.co.uk/",
-      "status": "Winter wheels only",
+      "status": "Status text not found \u2014 check website manually",
       "last_updated": "Not specified",
       "badge": "unknown"
     },
@@ -102,9 +102,9 @@
     {
       "course_name": "West Herts",
       "url": "https://www.westhertsgolfclub.co.uk/",
-      "status": "Course Status \u25cf West Herts Golf Course: Course Open. Carry preferred. Pull trolley/medical exemption electric. No buggies (damp/slippery ground conditions). Range Open from 9.15.",
+      "status": "Course Status \u25cf West Herts Golf Course: Course/Range CLOSED.",
       "last_updated": "Not specified",
-      "badge": "open"
+      "badge": "closed"
     }
   ]
 }
