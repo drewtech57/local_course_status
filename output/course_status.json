@@ -1,5 +1,5 @@
 {
-  "last_run": "Friday 25 December 2026, 08:33",
+  "last_run": "Friday 25 December 2026, 08:43",
   "courses": [
     {
       "course_name": "Berkhamsted",
@@ -88,7 +88,7 @@
     {
       "course_name": "Stocks",
       "url": "https://stocksgolfclub.co.uk/",
-      "status": "Status text not found \u2014 check website manually",
+      "status": "Winter wheels only",
       "last_updated": "Not specified",
       "badge": "unknown"
     },
