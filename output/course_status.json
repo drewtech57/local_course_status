@@ -1,5 +1,5 @@
 {
-  "last_run": "Sunday 27 December 2026, 10:06",
+  "last_run": "Sunday 27 December 2026, 10:57",
   "courses": [
     {
       "course_name": "Berkhamsted",
@@ -25,9 +25,9 @@
     {
       "course_name": "Burnham Beeches",
       "url": "https://www.bbgc.co.uk/",
-      "status": "Error checking site: HTTPSConnectionPool(host='www.bbgc.co.uk', port=443): Read timed out. (read timeout=15)",
-      "last_updated": "Unavailable",
-      "badge": "unknown"
+      "status": "Course Status Golf Course & Practice Facilities are Open with the following restrictions Level - 4 Carry Only. Thank you Updated: 26th Dec 2026",
+      "last_updated": "26th Dec 2026",
+      "badge": "open"
     },
     {
       "course_name": "Dunstable Downs",
@@ -39,23 +39,23 @@
     {
       "course_name": "Hadley Wood",
       "url": "https://www.hadleywoodgc.com/",
-      "status": "Error checking site: HTTPSConnectionPool(host='www.hadleywoodgc.com', port=443): Read timed out. (read timeout=15)",
-      "last_updated": "Unavailable",
-      "badge": "unknown"
+      "status": "Course Status Course Status Course open. Trolleys may be used. Golf mats must be used. Updated: 27th Dec 2026",
+      "last_updated": "27th Dec 2026",
+      "badge": "open"
     },
     {
       "course_name": "Harpenden",
       "url": "https://www.harpendengolfclub.co.uk/",
       "status": "The course is open. We ask all golfers to carry. For the few unable to carry their clubs a lightweight pull trolley may be used. Fairway mats are compulsory. Thank you Updated: 27th Dec 2026",
-      "last_updated": "2026-12-27 10:00:11",
+      "last_updated": "2026-12-27 10:30:06",
       "badge": "open"
     },
     {
       "course_name": "Harpenden Common",
       "url": "https://www.harpendencommongolfclub.co.uk/",
-      "status": "Error checking site: HTTPSConnectionPool(host='www.harpendencommongolfclub.co.uk', port=443): Read timed out. (read timeout=15)",
-      "last_updated": "Unavailable",
-      "badge": "unknown"
+      "status": "Weather for Today Sun 27 6\u00baC Course Status Course Status \u2705COURSE OPEN \u2705 \u2013 No buggies permitted, including medical exemptions \u2013 Medically registered trolleys only \u2013 90\u00b0 trolley rule in effect \u2013 Fairway mats compulsory...",
+      "last_updated": "21st Dec 2026",
+      "badge": "open"
     },
     {
       "course_name": "Mid Herts",
