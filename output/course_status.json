@@ -1,5 +1,5 @@
 {
-  "last_run": "Saturday 02 January 2027, 08:32",
+  "last_run": "Saturday 02 January 2027, 09:27",
   "courses": [
     {
       "course_name": "Berkhamsted",
@@ -47,13 +47,13 @@
       "course_name": "Harpenden",
       "url": "https://www.harpendengolfclub.co.uk/",
       "status": "The course is open. We ask all golfers to carry. For the few unable to carry their clubs a lightweight pull trolley may be used. Fairway mats are compulsory Thank you Updated: 2nd Jan 2027",
-      "last_updated": "2027-01-02 08:30:07",
+      "last_updated": "2027-01-02 09:00:10",
       "badge": "open"
     },
     {
       "course_name": "Harpenden Common",
       "url": "https://www.harpendencommongolfclub.co.uk/",
-      "status": "Weather for Today Sat 2 2\u00baC Course Status Course Status \u2705COURSE OPEN \u2705 \u2013 No buggies permitted, including medical exemptions \u2013 Medically registered trolleys only \u2013 90\u00b0 trolley rule in effect \u2013 Fairway mats compulsory...",
+      "status": "Weather for Today Sat 2 1\u00baC Course Status Course Status \u2705COURSE OPEN \u2705 \u2013 No buggies permitted, including medical exemptions \u2013 Medically registered trolleys only \u2013 90\u00b0 trolley rule in effect \u2013 Fairway mats compulsory...",
       "last_updated": "2nd Jan 2027",
       "badge": "open"
     },
@@ -74,7 +74,7 @@
     {
       "course_name": "Porters Park",
       "url": "https://www.portersparkgolfclub.co.uk/",
-      "status": "Course Status \u25cf Porters Park: Course and range closed. Next inspection will be Sunday morning & a decision will be made by 7:30. Check website before home.",
+      "status": "Course Status \u25cf Porters Park: Course and range closed. Next inspection will be Sunday morning & a decision will be made by 7:30. Please check website before leaving home.",
       "last_updated": "Not specified",
       "badge": "closed"
     },
